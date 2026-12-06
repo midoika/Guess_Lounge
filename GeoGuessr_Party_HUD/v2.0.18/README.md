@@ -40,9 +40,13 @@
 
 通常は、画面上部に以下の順で表示します。**Auto中はResetを隠し、鉛筆アイコンだけを小さく表示**します。
 
-`Map: マップ名` ｜ **青の勝ち数（自動）** ｜（中央の空白）｜ **赤の勝ち数（自動）** `Reset／✎` ｜ `Mode / Time / HP / 更新` ｜ `Copy Game URL`
-
+### オートモード
 ![オートモードの見た目](https://github.com/midoika/Guess_Lounge/blob/main/GeoGuessr_Party_HUD/v2.0.18/appearance.png)
+
+
+### マニュアルモード
+`Map: マップ名` ｜ **青の勝ち数（自動）** ｜（中央の空白）｜ **赤の勝ち数（自動）** `Reset／↺` ｜ `Mode / Time / HP / 更新` ｜ `Copy Game URL`
+![マニュアルモードの見た目](https://github.com/midoika/Guess_Lounge/blob/main/GeoGuessr_Party_HUD/v2.0.18/appearance_manual_mode.png)
 
 | 表示・ボタン | 使い方 |
 | --- | --- |
