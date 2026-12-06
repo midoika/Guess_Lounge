@@ -42,6 +42,8 @@
 
 `Map: マップ名` ｜ **青の勝ち数（自動）** ｜（中央の空白）｜ **赤の勝ち数（自動）** `Reset／✎` ｜ `Mode / Time / HP / 更新` ｜ `Copy Game URL`
 
+![オートモードの見た目](https://github.com/midoika/Guess_Lounge/blob/main/GeoGuessr_Party_HUD/v2.0.18/appearance.png)
+
 | 表示・ボタン | 使い方 |
 | --- | --- |
 | **Map: マップ名** | 現在のマップを表示。クリックするとマップページを開きます。 |
