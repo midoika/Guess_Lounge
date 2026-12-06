@@ -45,7 +45,7 @@
 
 
 ### マニュアルモード
-`Map: マップ名` ｜ **青の勝ち数（自動）** ｜（中央の空白）｜ **赤の勝ち数（自動）** `Reset／↺` ｜ `Mode / Time / HP / 更新` ｜ `Copy Game URL`
+`Map: マップ名` ｜ 青勝ち数カウンタ`+`,`-` ｜ **青の勝ち数** ｜（中央の空白）｜ **赤の勝ち数** ｜ 赤勝ち数カウンタ`+`,`-` ｜ `Reset／↺` ｜ `Mode / Time / HP / 更新` ｜ `Copy Game URL`
 ![マニュアルモードの見た目](https://github.com/midoika/Guess_Lounge/blob/main/GeoGuessr_Party_HUD/v2.0.18/appearance_manual_mode.png)
 
 | 表示・ボタン | 使い方 |
