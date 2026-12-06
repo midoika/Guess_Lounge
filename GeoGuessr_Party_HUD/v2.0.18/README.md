@@ -15,9 +15,26 @@
 3. **旧版 `GeoGuessr Lobby Map Info`、`GeoGuessr Game URL Copier`、他の版の `GeoGuessr Party HUD` を無効化**します。旧版はサイト更新により正常に動作しない場合があるため、統合版だけを有効にして二重起動を避けてください。
 4. GeoGuessrのParty Lobbyを開き、必要に応じてページを再読み込みします。
 
-対象ページ：`https://www.geoguessr.com/party/lobby/…` および `https://www.geoguessr.com/party/lobby`（ロビーを選択済みの場合）。
+## インストール方法
 
-**npm・Node.js・外部ライブラリは不要です。**
+1. ブラウザに **Tampermonkey** をインストールします。
+- [公式HP](https://www.tampermonkey.net/)
+  - [Google Chrome版](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=ja&pli=1)
+    ![Tampermonkeyインストール方法](https://github.com/midoika/Guess_Lounge/blob/main/geoguessr-live-challenge-tampermonkey/how_to_install_Tampermonkey.png)
+  - [Firefox版](https://addons.mozilla.org/ja/firefox/addon/tampermonkey/)
+  - [Microsoft Edge版](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd)
+  
+2. [geoguessr-live-challenge-compact.user.js](https://github.com/midoika/Guess_Lounge/blob/main/geoguessr-live-challenge-tampermonkey/geoguessr-live-challenge-compact.user.js) に移動しコードをコピーします。
+![設定ファイルのコピー方法](https://github.com/midoika/Guess_Lounge/blob/main/geoguessr-live-challenge-tampermonkey/how_to_copy_js.png)
+3. Tampermonkeyアイコン → `新規スクリプトを追加` を開きます。
+![Tampermonkey開き方](https://github.com/midoika/Guess_Lounge/blob/main/geoguessr-live-challenge-tampermonkey/how_to_open_Tampermonkey.png)
+4. 最初から入っているコードを全部削除します。
+5. 2でコピーしたコードを、Tampermonkeyのエディタへ貼り付けます。
+6. `Ctrl + S` で保存します。
+![Tampermonkeyに保存する方法](https://github.com/midoika/Guess_Lounge/blob/main/geoguessr-live-challenge-tampermonkey/how_to_save_code_on_Tampermonkey.png)
+7. GeoGuessr の Party Lobby ページを開き直します。
+
+一度保存すれば、Chrome / Firefox を再起動しても再設定は不要です。
 
 ## 2. 画面と操作
 
