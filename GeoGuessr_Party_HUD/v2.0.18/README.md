@@ -24,7 +24,7 @@
   - [Firefox版](https://addons.mozilla.org/ja/firefox/addon/tampermonkey/)
   - [Microsoft Edge版](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd)
   
-2. [geoguessr-live-challenge-compact.user.js](https://github.com/midoika/Guess_Lounge/blob/main/geoguessr-live-challenge-tampermonkey/geoguessr-live-challenge-compact.user.js) に移動しコードをコピーします。
+2. [GeoGuessr_Party_HUD_v2.0.18.user.js](https://github.com/midoika/Guess_Lounge/blob/main/GeoGuessr_Party_HUD/v2.0.18/GeoGuessr_Party_HUD_v2.0.18.user.js) に移動しコードをコピーします。
 ![設定ファイルのコピー方法](https://github.com/midoika/Guess_Lounge/blob/main/geoguessr-live-challenge-tampermonkey/how_to_copy_js.png)
 3. Tampermonkeyアイコン → `新規スクリプトを追加` を開きます。
 ![Tampermonkey開き方](https://github.com/midoika/Guess_Lounge/blob/main/geoguessr-live-challenge-tampermonkey/how_to_open_Tampermonkey.png)
