@@ -248,6 +248,13 @@
     <button id="toggleMapLanguageButton">Map: English</button>
     <button id="toggleMeshButton">Hokkaido Mesh</button>
     <button id="togglePolygonButton">境界表示</button>
+    <button type="button" id="lc-csvToggle" aria-controls="lc-manual" aria-expanded="false" disabled>▼ CSVを開く</button>
+    <button type="button" id="lc-copy" disabled>CSVをコピー</button>
+    <button type="button" id="lc-download" disabled>HTMLをダウンロード</button>
+    <span id="lc-msg" role="status"></span>
+    <div><textarea id="lc-manual" hidden readonly rows="8" wrap="off" spellcheck="false"
+        aria-label="総合順位順のCSV" style="width:100%;box-sizing:border-box"></textarea></div>
+    <script src="./download-html.js"></script>
 
     <div id="leaderboard">
         <h4>リーダーボード (点数クリックでゲス地点へズームする。Click scores to zoom in the places they guessed.)</h4>
@@ -766,6 +773,7 @@
                     }
 
                     const data = doc.data();
+                    window.setupLiveExports?.(data);
                     displaySummary(data);
 
                     const coordinates = [];
