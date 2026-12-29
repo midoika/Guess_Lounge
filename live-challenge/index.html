@@ -378,6 +378,10 @@
                     window.open(`https://mapfan.com/map?c=${lat},${lng},15&s=std,pc,ja&p=none`, '_blank');
                 }));
 
+                contextMenu.appendChild(createMenuItem('この辺に住む', () => {
+                    window.open(`https://mapfan.com/map/realestate/search?c=${lat},${lng},15&property_type=rent-housing&s=std,pc,ja`, '_blank', 'noopener,noreferrer');
+                }));
+
                 contextMenu.appendChild(createMenuItem('Bing マップで見る', () => {
                     window.open(`https://www.bing.com/maps?cp=${lat}%7E${lng}&lvl=14.2`, '_blank');
                 }));
